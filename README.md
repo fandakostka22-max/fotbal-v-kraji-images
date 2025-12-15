@@ -1,0 +1,1 @@
+# fotbal-v-kraji-images
